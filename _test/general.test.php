@@ -15,6 +15,8 @@
  * OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
  */
 
+use dokuwiki\MailUtils;
+
 /**
  * General tests for the geophp plugin
  *
@@ -46,9 +48,9 @@ class general_plugin_geophp_test extends DokuWikiTest
         $this->assertArrayHasKey('url', $info);
 
         $this->assertEquals('geophp', $info['base']);
-        $this->assertRegExp('/^https?:\/\//', $info['url']);
-        $this->assertTrue(mail_isvalid($info['email']));
-        $this->assertRegExp('/^\d\d\d\d-\d\d-\d\d$/', $info['date']);
+        $this->assertMatchesRegularExpression('/^https?:\/\//', $info['url']);
+        $this->assertTrue(MailUtils::isValid($info['email']));
+        $this->assertMatchesRegularExpression('/^\d\d\d\d-\d\d-\d\d$/', $info['date']);
         $this->assertTrue(false !== strtotime($info['date']));
     }
 
@@ -59,7 +61,9 @@ class general_plugin_geophp_test extends DokuWikiTest
     {
         global $plugin_controller;
         $this->assertContains(
-            'geophp', $plugin_controller->getList(), "geophp plugin is loaded"
+            'geophp',
+            $plugin_controller->getList(),
+            "geophp plugin is loaded"
         );
     }
 }

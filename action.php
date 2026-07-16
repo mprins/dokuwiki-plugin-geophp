@@ -1,7 +1,5 @@
 <?php
 
-// phpcs:disable Squiz.Classes.ValidClassName.NotCamelCaps
-// phpcs:disable PSR1.Files.SideEffects
 /*
 * Copyright (c) 2022 Mark C. Prins <mprins@users.sf.net>
 *
@@ -29,13 +27,16 @@ require_once __DIR__ . '/vendor/autoload.php';
  * DokuWiki Plugin geophp (Action Component).
  *
  * @author Mark Prins
+ *
+ * @phpcs:disable Squiz.Classes.ValidClassName.NotPascalCase
+ * @phpcs:disable PSR1.Files.SideEffects
  */
 class action_plugin_geophp extends Plugin
 {
     /**
      * plugin should use this method to register its handlers with the DokuWiki's event controller
      *
-     * @param    $controller DokuWiki's event controller object. Also available as global $EVENT_HANDLER
+     * @param $controller DokuWiki's event controller object. Also available as global $EVENT_HANDLER
      */
     final public function register(EventHandler $controller): void
     {
