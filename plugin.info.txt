@@ -1,8 +1,8 @@
-base    geophp
-author  Mark C. Prins
-email   mprins@users.sf.net
-date    2025-05-16
-name    geoPHP plugin for DokuWiki
-desc    Provides access to the geoPHP library available at https://github.com/funiq/geoPHP.
-url     https://www.dokuwiki.org/plugin:geophp
-minphp 8.0
+base   geophp
+author Mark C. Prins
+email  mprins@users.sf.net
+date   2026-07-17
+name   geoPHP plugin for DokuWiki
+desc   Provides access to the geoPHP library available at https://github.com/funiq/geoPHP.
+url    https://www.dokuwiki.org/plugin:geophp
+minphp 8.2

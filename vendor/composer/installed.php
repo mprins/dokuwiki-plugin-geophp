@@ -3,7 +3,7 @@
         'name' => 'mprins/dokuwiki-plugin-geophp',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '29bc4b5067a8f29fe9bf24c2feb82553e8c62172',
+        'reference' => '1fdb7b3bbb87a0aa2ff69732dc8b9e34b6bbe988',
         'type' => 'plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'mprins/dokuwiki-plugin-geophp' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '29bc4b5067a8f29fe9bf24c2feb82553e8c62172',
+            'reference' => '1fdb7b3bbb87a0aa2ff69732dc8b9e34b6bbe988',
             'type' => 'plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
